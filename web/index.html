@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice Sathi AI — Accessible Citizen &amp; Scheme Assistant</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Bar -->
+    <header class="top-bar">
+      <div class="top-left">
+        <button id="back-btn" class="icon-btn hidden" aria-label="Back to Home" title="Back">←</button>
+        <div class="brand-lockup">
+          <div class="brand-badge" aria-hidden="true">🎙️</div>
+          <div>
+            <div class="brand-title">Voice Sathi AI</div>
+            <div class="brand-sub" id="env-status-line">Checking runtime status...</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button id="mode-toggle-btn" class="pill-btn" title="Switch Voice / Typing Mode">🎤 Voice</button>
+        <select id="language-select" class="lang-select" aria-label="Select Language">
+          <option value="mr">मराठी (Marathi)</option>
+          <option value="hi">हिंदी (Hindi)</option>
+          <option value="en" selected>English</option>
+        </select>
+        <button id="privacy-quick-btn" class="icon-btn shield-btn" title="Privacy Guardian" aria-label="Privacy Guardian">🛡️</button>
+      </div>
+    </header>
+
+    <!-- API Key / Offline Engine Notice Banner -->
+    <div id="key-status-banner" class="status-banner" role="status">
+      <span id="key-status-text">Running built-in multilingual engine (no API key required)</span>
+      <span class="status-pill" id="key-status-pill">Ready</span>
+    </div>
+
+    <!-- Main Scrollable Viewport -->
+    <main id="main-content" class="main-content"></main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav" aria-label="Primary Navigation">
+      <button class="nav-item active" data-screen="home">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label" data-i18n="nav_home">Home</span>
+      </button>
+      <button class="nav-item" data-screen="assistant">
+        <span class="nav-icon">🎙️</span>
+        <span class="nav-label" data-i18n="nav_assistant">Assistant</span>
+      </button>
+      <button class="nav-item" data-screen="schemes">
+        <span class="nav-icon">🏛️</span>
+        <span class="nav-label" data-i18n="nav_schemes">Schemes</span>
+      </button>
+      <button class="nav-item" data-screen="forms">
+        <span class="nav-icon">📝</span>
+        <span class="nav-label" data-i18n="nav_forms">Forms</span>
+      </button>
+      <button class="nav-item" data-screen="privacy">
+        <span class="nav-icon">🛡️</span>
+        <span class="nav-label" data-i18n="nav_privacy">Privacy</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast hidden" role="alert"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

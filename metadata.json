@@ -1,0 +1,11 @@
+{
+  "name": "Voice Sathi",
+  "description": "Accessible voice and typing AI assistant for government schemes, document reading, guided form filling, and privacy protection in Marathi, Hindi, and English.",
+  "requestFramePermissions": [
+    "android.permission.RECORD_AUDIO",
+    "android.permission.CAMERA"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
